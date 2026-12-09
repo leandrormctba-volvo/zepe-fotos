@@ -1,0 +1,402 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:00.257
+Olá!
+
+2
+00:00:00.257 --> 00:00:04.237
+Neste vídeo eu vou te mostrar como funciona o site ZePe Fotos:
+
+3
+00:00:04.237 --> 00:00:12.133
+as telas que o cliente usa, o painel do administrador, como criar os logins e como receber pagamentos por cartão e por Pix.
+
+4
+00:00:12.133 --> 00:00:14.316
+Esta é uma versão de demonstração.
+
+5
+00:00:14.316 --> 00:00:18.360
+No final, eu explico o que falta para colocar no ar de verdade.
+
+6
+00:00:19.160 --> 00:00:20.705
+Esta é a página inicial.
+
+7
+00:00:20.705 --> 00:00:26.176
+Para acessar, é só abrir o endereço do site no navegador do computador ou do celular.
+
+8
+00:00:26.176 --> 00:00:30.424
+Em cima ficam o menu, o carrinho e os botões Entrar e Cadastre-se.
+
+9
+00:00:30.424 --> 00:00:31.905
+No centro fica a busca:
+
+10
+00:00:31.905 --> 00:00:37.376
+a pessoa digita o nome do evento em que participou, e os resultados aparecem na hora.
+
+11
+00:00:38.176 --> 00:00:39.800
+Aqui eu digitei corrida.
+
+12
+00:00:39.800 --> 00:00:44.537
+A busca entende palavras sem acento e até pequenos erros de digitação.
+
+13
+00:00:44.537 --> 00:00:47.582
+Dá para filtrar por data, cidade e categoria.
+
+14
+00:00:47.582 --> 00:00:51.304
+Cada cartão mostra o evento, o local, a data e o preço.
+
+15
+00:00:52.104 --> 00:00:58.052
+Dentro de um evento aberto, como uma corrida, a pessoa encontra as próprias fotos de três jeitos:
+
+16
+00:00:58.052 --> 00:01:01.179
+pelo número de peito, pelo nome, ou por uma selfie.
+
+17
+00:01:01.179 --> 00:01:04.551
+Aqui eu busquei o número 1287.
+
+18
+00:01:04.551 --> 00:01:10.008
+As fotos aparecem pequenas e com a marca d'água ZePe Fotos, para proteger o seu trabalho.
+
+19
+00:01:10.808 --> 00:01:20.273
+Na busca por selfie, a pessoa autoriza o uso da imagem, como pede a LGPD, tira ou envia uma foto do rosto, e o site mostra as fotos parecidas.
+
+20
+00:01:20.273 --> 00:01:26.072
+Nesta demonstração, a detecção do rosto é real, e a comparação com as fotos é simulada.
+
+21
+00:01:26.872 --> 00:01:29.373
+As fotos escolhidas vão para o carrinho.
+
+22
+00:01:29.373 --> 00:01:33.1000
+Com quatro fotos ou mais do mesmo evento, o preço de pacote entra sozinho.
+
+23
+00:01:33.1000 --> 00:01:39.064
+Para finalizar a compra, o cliente precisa entrar na conta dele, ou se cadastrar.
+
+24
+00:01:39.864 --> 00:01:42.060
+É assim que o cliente cria a conta:
+
+25
+00:01:42.060 --> 00:01:48.019
+nome, e-mail, celular, e uma senha com pelo menos oito caracteres, misturando letras e números.
+
+26
+00:01:48.019 --> 00:01:51.093
+A barrinha colorida mostra se a senha está forte.
+
+27
+00:01:51.093 --> 00:01:54.229
+Ele aceita os termos e clica em Criar minha conta.
+
+28
+00:01:54.229 --> 00:01:57.240
+Também dá para oferecer o cadastro com o Google.
+
+29
+00:01:58.040 --> 00:02:01.404
+Nas próximas vezes, ele entra com o e-mail e a senha.
+
+30
+00:02:01.404 --> 00:02:07.688
+Se esquecer a senha, clica em Esqueci minha senha e recebe um código no e-mail para criar uma nova.
+
+31
+00:02:08.488 --> 00:02:12.283
+No pagamento, o cliente escolhe Pix ou cartão de crédito.
+
+32
+00:02:12.283 --> 00:02:13.947
+No Pix aparece o QR Code.
+
+33
+00:02:13.947 --> 00:02:17.009
+No cartão, abre a tela segura do Mercado Pago.
+
+34
+00:02:17.009 --> 00:02:21.736
+Quando o pagamento é aprovado, as fotos são liberadas sem marca d'água.
+
+35
+00:02:22.536 --> 00:02:26.208
+Em Minha conta, o cliente acompanha os pedidos dele.
+
+36
+00:02:27.008 --> 00:02:31.160
+E em Minhas fotos, ele baixa as fotos compradas quando quiser.
+
+37
+00:02:31.960 --> 00:02:36.026
+Para casamentos, formaturas e festas, existe a galeria privada.
+
+38
+00:02:36.026 --> 00:02:38.542
+Aqui o cliente não precisa de cadastro:
+
+39
+00:02:38.542 --> 00:02:43.576
+ele recebe de você um link e uma senha, digita a senha, e vê só as fotos dele.
+
+40
+00:02:44.376 --> 00:02:48.138
+Na galeria, ele marca as fotos que quer, por exemplo:
+
+41
+00:02:48.138 --> 00:02:51.048
+dez, treze, quatorze, quinze e dezesseis.
+
+42
+00:02:51.048 --> 00:02:54.243
+Depois revisa e clica em Enviar ao fotógrafo.
+
+43
+00:02:54.243 --> 00:02:55.804
+E você recebe o aviso:
+
+44
+00:02:55.804 --> 00:03:01.128
+Laura Andrade selecionou as fotos dez, treze, quatorze, quinze e dezesseis.
+
+45
+00:03:01.928 --> 00:03:04.664
+Agora, a parte do administrador, que é você.
+
+46
+00:03:04.664 --> 00:03:10.446
+Na primeira vez que o site for publicado, ao abrir o painel administrador, aparece esta tela:
+
+47
+00:03:10.446 --> 00:03:12.436
+Crie seu login de administrador.
+
+48
+00:03:12.436 --> 00:03:17.596
+Você coloca seu nome, seu e-mail e uma senha forte, e clica em Criar administrador.
+
+49
+00:03:17.596 --> 00:03:23.192
+Quem preencher primeiro vira o dono do painel, então faça isso assim que o site for ao ar.
+
+50
+00:03:23.992 --> 00:03:28.946
+Depois disso, você sempre entra por esta tela, a do Painel administrador.
+
+51
+00:03:28.946 --> 00:03:30.981
+O link fica no rodapé do site.
+
+52
+00:03:30.981 --> 00:03:33.560
+Os clientes não conseguem entrar aqui:
+
+53
+00:03:33.560 --> 00:03:35.392
+só contas de administrador.
+
+54
+00:03:36.192 --> 00:03:38.163
+Esta é a visão geral do painel:
+
+55
+00:03:38.163 --> 00:03:42.296
+faturamento, vendas, pedidos para atender e clientes cadastrados.
+
+56
+00:03:42.296 --> 00:03:47.064
+Tem também um gráfico das vendas da semana e uma lista de primeiros passos.
+
+57
+00:03:47.864 --> 00:03:50.862
+Em Eventos e fotos ficam todos os eventos.
+
+58
+00:03:50.862 --> 00:03:56.072
+Você pode ver como cada um aparece no site, ocultar, ou publicar de novo.
+
+59
+00:03:56.872 --> 00:03:59.692
+Para criar um evento, clique em Novo evento.
+
+60
+00:03:59.692 --> 00:04:03.794
+Preencha o nome, o tipo, a categoria, a data, o local e o preço.
+
+61
+00:04:03.794 --> 00:04:07.575
+Arraste as fotos para o quadro e clique em Publicar evento.
+
+62
+00:04:07.575 --> 00:04:10.523
+O tipo À venda é para corridas, jogos e shows.
+
+63
+00:04:10.523 --> 00:04:13.984
+O tipo Galeria privada é para casamentos e formaturas.
+
+64
+00:04:14.784 --> 00:04:19.584
+Em Pedidos e vendas chegam as compras e as seleções das galerias privadas.
+
+65
+00:04:19.584 --> 00:04:25.032
+Você vê como o aviso chega no WhatsApp ou no e-mail, e marca o pedido como entregue.
+
+66
+00:04:25.832 --> 00:04:29.290
+Em Clientes aparecem as pessoas que criaram conta.
+
+67
+00:04:29.290 --> 00:04:31.158
+As senhas ficam protegidas:
+
+68
+00:04:31.158 --> 00:04:33.440
+nem o administrador consegue ver.
+
+69
+00:04:34.240 --> 00:04:39.512
+Em Senhas de galerias, você cria o acesso de cada cliente de casamento ou formatura.
+
+70
+00:04:39.512 --> 00:04:46.792
+Escolha o evento, gere a senha, e o site monta a mensagem pronta, com o link e a senha, para você colar no WhatsApp.
+
+71
+00:04:47.592 --> 00:04:48.952
+Agora, os pagamentos.
+
+72
+00:04:48.952 --> 00:04:53.486
+O jeito mais simples de receber por cartão e por Pix é o Mercado Pago.
+
+73
+00:04:53.486 --> 00:04:54.069
+Passo um:
+
+74
+00:04:54.069 --> 00:04:58.409
+crie uma conta no Mercado Pago, de preferência como MEI ou empresa.
+
+75
+00:04:58.409 --> 00:04:59.121
+Passo dois:
+
+76
+00:04:59.121 --> 00:05:04.562
+no portal de desenvolvedores do Mercado Pago, crie uma aplicação chamada ZePe Fotos.
+
+77
+00:05:04.562 --> 00:05:05.275
+Passo três:
+
+78
+00:05:05.275 --> 00:05:06.635
+copie as credenciais.
+
+79
+00:05:06.635 --> 00:05:08.708
+A Public Key pode ficar no site.
+
+80
+00:05:08.708 --> 00:05:14.731
+Já o Access Token é secreto, como a senha do seu caixa, e fica só no servidor, nunca no site.
+
+81
+00:05:14.731 --> 00:05:15.573
+Passo quatro:
+
+82
+00:05:15.573 --> 00:05:19.524
+faça vendas de teste com os cartões de teste do Mercado Pago.
+
+83
+00:05:19.524 --> 00:05:20.302
+Passo cinco:
+
+84
+00:05:20.302 --> 00:05:25.872
+ative as credenciais de produção, e o dinheiro passa a cair na sua conta Mercado Pago.
+
+85
+00:05:26.672 --> 00:05:31.143
+Para o Pix, cadastre uma chave Pix dentro da sua conta Mercado Pago.
+
+86
+00:05:31.143 --> 00:05:37.388
+Assim, quando o cliente paga, o Mercado Pago confirma na hora e o site libera as fotos sozinho.
+
+87
+00:05:37.388 --> 00:05:46.987
+Também dá para receber o Pix direto no seu banco, mas, para a confirmação automática, o banco exige contratar a API Pix, normalmente só para CNPJ.
+
+88
+00:05:46.987 --> 00:05:49.880
+Sem ela, você confere cada pagamento na mão.
+
+89
+00:05:50.680 --> 00:05:54.188
+Em Administradores, você pode dar acesso a um assistente:
+
+90
+00:05:54.188 --> 00:06:00.097
+coloque o nome, o e-mail e uma senha provisória, e peça para a pessoa trocar no primeiro acesso.
+
+91
+00:06:00.097 --> 00:06:03.544
+Você também pode remover um administrador quando quiser.
+
+92
+00:06:04.344 --> 00:06:09.204
+Por fim, a página Como funciona tem tudo isso por escrito, junto com este vídeo.
+
+93
+00:06:09.204 --> 00:06:10.419
+Um aviso importante:
+
+94
+00:06:10.419 --> 00:06:12.302
+esta versão é uma demonstração.
+
+95
+00:06:12.302 --> 00:06:16.676
+Os logins e os pedidos ficam salvos só no navegador de quem está usando.
+
+96
+00:06:16.676 --> 00:06:26.456
+Para valer com clientes reais, o próximo passo é ligar o site ao Supabase, que cuida dos logins e do banco de dados, e ao Mercado Pago, que cuida dos pagamentos.
+
+97
+00:06:26.456 --> 00:06:29.736
+As telas que você viu aqui já estão prontas para isso.
+
+98
+00:06:30.536 --> 00:06:37.025
+Para começar, abra o link do site, clique em Painel administrador, no rodapé, e explore à vontade.
+
+99
+00:06:37.025 --> 00:06:44.705
+O administrador de teste é admin@zepefotos.com.br, com a senha zepe2026.
+
+100
+00:06:44.705 --> 00:06:45.632
+Até a próxima!
+
