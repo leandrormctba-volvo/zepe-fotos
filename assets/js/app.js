@@ -854,7 +854,19 @@
       <div class="admin-main"><div class="admin-top"><div><h1>${title}</h1>${subtitle ? `<p>${subtitle}</p>` : ''}</div>
         <span class="admin-user"><span class="avatar">${esc(initials(u.name))}</span>${esc(u.name)}</span></div>${content}</div></div>`;
     $('.admin-out').onclick = () => { setSession(null); toast('Você saiu do painel.'); location.hash = '#/admin/login'; };
+    // No celular o menu vira uma faixa horizontal: rola até a página atual
+    const side = $('.admin-side'), cur = $('.admin-side a[aria-current]');
+    if (side && cur && side.scrollWidth > side.clientWidth) side.scrollLeft = cur.offsetLeft - (side.clientWidth - cur.offsetWidth) / 2;
+    labelTables();
   }
+  // Copia o título de cada coluna para as células, para as tabelas virarem cartões no celular
+  function labelTables() {
+    $$('table.data', main).forEach((t) => {
+      const heads = $$('thead th', t).map((th) => th.textContent.trim());
+      $$('tbody tr', t).forEach((tr) => [...tr.children].forEach((td, i) => { if (!td.hasAttribute('data-label')) td.setAttribute('data-label', heads[i] || ''); }));
+    });
+  }
+  new MutationObserver(() => { if (document.body.classList.contains('admin-mode')) labelTables(); }).observe(main, { childList: true, subtree: true });
   const statusLabel = { novo: 'Novo', pago: 'Pago, a entregar', entregue: 'Entregue', atendido: 'Atendido' };
   function orderText(o) {
     return o.type === 'selecao' ? `Olá! ${o.person} selecionou as fotos ${listNums(o.photos)} (${o.event}).${o.message ? `\nRecado: ${o.message}` : ''}`
